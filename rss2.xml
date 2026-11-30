@@ -15,8 +15,43 @@
     <atom:link href="https://www.starin.top/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Fri, 27 Nov 2026 03:22:37 GMT</pubDate>
+    <pubDate>Mon, 30 Nov 2026 03:29:54 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>Fastbootd 不是 Fastboot 2.0：一次把刷机模式讲清楚</title>
+      <link>https://www.starin.top/post/04b98a971203/</link>
+      <guid>https://www.starin.top/post/04b98a971203/</guid>
+      <pubDate>Mon, 30 Nov 2026 03:23:00 GMT</pubDate>
+      
+        
+        
+          
+          
+      <description>&lt;p&gt;刷机教程里最常见的一句话大概是“进入 Fastboot 刷入”。但如果你刷的是 Android 10 之后的机器，尤其是动态分区机型，照着这句话做，大概率会卡在某个 &lt;code&gt;Preflash validation failed&lt;/code&gt; 或者</description>
+          
+        
+      
+      
+      
+      
+      <category domain="https://www.starin.top/categories/Android/">Android</category>
+      
+      
+      <category domain="https://www.starin.top/tags/Android/">Android</category>
+      
+      <category domain="https://www.starin.top/tags/%E5%88%B7%E6%9C%BA/">刷机</category>
+      
+      <category domain="https://www.starin.top/tags/fastboot/">fastboot</category>
+      
+      <category domain="https://www.starin.top/tags/fastbootd/">fastbootd</category>
+      
+      <category domain="https://www.starin.top/tags/%E5%8A%A8%E6%80%81%E5%88%86%E5%8C%BA/">动态分区</category>
+      
+      
+      <comments>https://www.starin.top/post/04b98a971203/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>在小米平板 6S Pro 上跑 Pop!_OS 26.04 与 COSMIC</title>
@@ -1108,9 +1143,9 @@
       
       <category domain="https://www.starin.top/tags/Linux/">Linux</category>
       
-      <category domain="https://www.starin.top/tags/Python/">Python</category>
-      
       <category domain="https://www.starin.top/tags/%E6%A0%91%E8%8E%93%E6%B4%BE/">树莓派</category>
+      
+      <category domain="https://www.starin.top/tags/Python/">Python</category>
       
       <category domain="https://www.starin.top/tags/pip/">pip</category>
       
