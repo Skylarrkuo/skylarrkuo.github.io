@@ -180,16 +180,16 @@
   </entry>
   
   <entry>
-    <title>混合检索：Dense Embedding + BM25</title>
+    <title>混合检索架构实战：Dense Embedding + BM25 的原理与 Milvus 落地</title>
     <link href="https://www.starin.top/post/979e2b239e48/"/>
     <id>https://www.starin.top/post/979e2b239e48/</id>
     <published>2026-07-08T01:25:00.000Z</published>
-    <updated>2026-07-08T01:27:47.498Z</updated>
+    <updated>2026-12-04T01:24:04.100Z</updated>
     
     
-    <summary type="html">&lt;p&gt;在企业级 RAG（Retrieval-Augmented Generation，检索增强生成）系统的落地过程中，单纯依赖密集向量检索（Dense Retrieval）已经越来越难以满足高精度业务场景的需求。这一点在国家标准类文档知识库（GB/T、GB、行业规范）场景下尤为突出。&lt;/p&gt;
-&lt;p&gt;标准文档有其鲜明的结构特征：大量标准编号（如 &lt;code&gt;GB/T 17775-2024&lt;/code&gt;）、条款编号（如 &lt;code&gt;5.3.2&lt;/code&gt;）、专有名词、固定术语、精确数字阈值以及标准间的引用关系。这类内容的核心特点是：&lt;strong&gt;语义相似不等于关键信息匹配&lt;/strong&gt;。纯向量检索擅长捕捉语义关联，却常常丢失编号、数字、精确术语等关键证据，这也是很多 RAG 系统”答非所问”的核心原因。&lt;/p&gt;
-&lt;p&gt;混合检索（Hybrid Search）正是解决这一问题的主流方案：用密集向量捕捉语义，用 BM25 等稀疏检索算法锁定关键词，两者互补，共同提升召回准确率。&lt;/p&gt;</summary>
+    <summary type="html">&lt;p&gt;在企业级 RAG（Retrieval-Augmented Generation）系统的工程实践中，单一的密集向量检索（Dense Retrieval）在面对复杂业务数据时，往往会暴露出明显的能力边界。&lt;/p&gt;
+&lt;p&gt;当知识库中包含大量技术手册、API 文档、代码库、产品规格书或合规条例时，文本通常具备强结构化与高密度的实体特征——例如特定的错误码（&lt;code&gt;ERR_CONNECTION_REFUSED&lt;/code&gt;）、接口参数名、型号序列号（&lt;code&gt;SKU-8849-Pro&lt;/code&gt;）、专有缩写以及精确的数值阈值。这类检索需求的核心特征是：&lt;strong&gt;高语义相关性不等于精确信息命中&lt;/strong&gt;。双塔向量模型（Bi-Encoder）擅长捕捉上下文的全局语义，但由于将变长文本压缩为固定维度的稠密向量，信息在降维过程中不可避免地发生有损压缩，导致模型对字面精确匹配、长尾专有名词和数字高度不敏感。&lt;/p&gt;
+&lt;p&gt;混合检索（Hybrid Search）通过引入基于词法统计的稀疏检索（Sparse Retrieval，如 BM25）与密集向量检索进行双路召回，在底层特征空间上实现语义泛化与字面精确匹配的互补，已成为当前高精度 RAG 架构的标配。&lt;/p&gt;</summary>
     
     
     
@@ -207,6 +207,8 @@
     <category term="BM25" scheme="https://www.starin.top/tags/BM25/"/>
     
     <category term="混合检索" scheme="https://www.starin.top/tags/%E6%B7%B7%E5%90%88%E6%A3%80%E7%B4%A2/"/>
+    
+    <category term="信息检索" scheme="https://www.starin.top/tags/%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2/"/>
     
   </entry>
   

@@ -847,7 +847,7 @@ mjx-container[display="true"] + br {
 
         <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">134</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">135</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -884,7 +884,7 @@ mjx-container[display="true"] + br {
 </div>
                 <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">134</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">135</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -1405,15 +1405,15 @@ mjx-container[display="true"] + br {
                 <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
                     <h3 class="home-article-title">
                         <a href="/post/979e2b239e48/">
-                            混合检索：Dense Embedding + BM25
+                            混合检索架构实战：Dense Embedding + BM25 的原理与 Milvus 落地
                         </a>
                     </h3>
 
                     <div class="home-article-content markdown-body">
                         
-                            <p>在企业级 RAG（Retrieval-Augmented Generation，检索增强生成）系统的落地过程中，单纯依赖密集向量检索（Dense Retrieval）已经越来越难以满足高精度业务场景的需求。这一点在国家标准类文档知识库（GB/T、GB、行业规范）场景下尤为突出。</p>
-<p>标准文档有其鲜明的结构特征：大量标准编号（如 <code>GB/T 17775-2024</code>）、条款编号（如 <code>5.3.2</code>）、专有名词、固定术语、精确数字阈值以及标准间的引用关系。这类内容的核心特点是：<strong>语义相似不等于关键信息匹配</strong>。纯向量检索擅长捕捉语义关联，却常常丢失编号、数字、精确术语等关键证据，这也是很多 RAG 系统”答非所问”的核心原因。</p>
-<p>混合检索（Hybrid Search）正是解决这一问题的主流方案：用密集向量捕捉语义，用 BM25 等稀疏检索算法锁定关键词，两者互补，共同提升召回准确率。</p>
+                            <p>在企业级 RAG（Retrieval-Augmented Generation）系统的工程实践中，单一的密集向量检索（Dense Retrieval）在面对复杂业务数据时，往往会暴露出明显的能力边界。</p>
+<p>当知识库中包含大量技术手册、API 文档、代码库、产品规格书或合规条例时，文本通常具备强结构化与高密度的实体特征——例如特定的错误码（<code>ERR_CONNECTION_REFUSED</code>）、接口参数名、型号序列号（<code>SKU-8849-Pro</code>）、专有缩写以及精确的数值阈值。这类检索需求的核心特征是：<strong>高语义相关性不等于精确信息命中</strong>。双塔向量模型（Bi-Encoder）擅长捕捉上下文的全局语义，但由于将变长文本压缩为固定维度的稠密向量，信息在降维过程中不可避免地发生有损压缩，导致模型对字面精确匹配、长尾专有名词和数字高度不敏感。</p>
+<p>混合检索（Hybrid Search）通过引入基于词法统计的稀疏检索（Sparse Retrieval，如 BM25）与密集向量检索进行双路召回，在底层特征空间上实现语义泛化与字面精确匹配的互补，已成为当前高精度 RAG 架构的标配。</p>
                         
                     </div>
 
@@ -1478,7 +1478,7 @@ mjx-container[display="true"] + br {
         
     </div>
 
-    <a href="/post/979e2b239e48/">阅读全文<span class="seo-reader-text">混合检索：Dense Embedding + BM25</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+    <a href="/post/979e2b239e48/">阅读全文<span class="seo-reader-text">混合检索架构实战：Dense Embedding + BM25 的原理与 Milvus 落地</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
 </div>
 
                 </div>
@@ -1861,7 +1861,7 @@ UI UX Pro Max（以下简称 UUPM）这个插件想解决的就是这个问题�
                     </span>
                     
                         <span>
-                            共 108.8k 字
+                            共 109.2k 字
                         </span>
                     
                 </p>
