@@ -15,8 +15,41 @@
     <atom:link href="https://www.starin.top/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description></description>
-    <pubDate>Mon, 30 Nov 2026 03:29:54 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 01:35:49 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>为什么你总觉得自己比别人倒霉？一个藏在时间里的概率陷阱</title>
+      <link>https://www.starin.top/post/12602bacf0d2/</link>
+      <guid>https://www.starin.top/post/12602bacf0d2/</guid>
+      <pubDate>Thu, 24 Dec 2026 17:24:36 GMT</pubDate>
+      
+        
+        
+          
+          
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;今日主题：&lt;/strong&gt; 检查悖论（Inspection Paradox）与长度偏倚（Length Bias）&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;涉及领域：&lt;/strong&gt;</description>
+          
+        
+      
+      
+      
+      
+      
+      <category domain="https://www.starin.top/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/">概率论</category>
+      
+      <category domain="https://www.starin.top/tags/%E7%BB%9F%E8%AE%A1%E5%AD%A6/">统计学</category>
+      
+      <category domain="https://www.starin.top/tags/%E6%A3%80%E6%9F%A5%E6%82%96%E8%AE%BA/">检查悖论</category>
+      
+      <category domain="https://www.starin.top/tags/%E9%95%BF%E5%BA%A6%E5%81%8F%E5%80%9A/">长度偏倚</category>
+      
+      
+      <comments>https://www.starin.top/post/12602bacf0d2/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>Fastbootd 不是 Fastboot 2.0：一次把刷机模式讲清楚</title>
@@ -309,11 +342,11 @@
       
       <category domain="https://www.starin.top/tags/Hexo/">Hexo</category>
       
+      <category domain="https://www.starin.top/tags/Claude-Code/">Claude Code</category>
+      
       <category domain="https://www.starin.top/tags/Vue-js/">Vue.js</category>
       
       <category domain="https://www.starin.top/tags/Node-js/">Node.js</category>
-      
-      <category domain="https://www.starin.top/tags/Claude-Code/">Claude Code</category>
       
       <category domain="https://www.starin.top/tags/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/">AI辅助开发</category>
       
@@ -471,6 +504,8 @@
       <category domain="https://www.starin.top/categories/%E7%A1%AC%E4%BB%B6%E5%BC%80%E5%8F%91/">硬件开发</category>
       
       
+      <category domain="https://www.starin.top/tags/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/">学习路线</category>
+      
       <category domain="https://www.starin.top/tags/%E7%A1%AC%E4%BB%B6%E5%BC%80%E5%8F%91/">硬件开发</category>
       
       <category domain="https://www.starin.top/tags/%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF/">电子电路</category>
@@ -478,8 +513,6 @@
       <category domain="https://www.starin.top/tags/%E5%8D%95%E7%89%87%E6%9C%BA/">单片机</category>
       
       <category domain="https://www.starin.top/tags/PCB/">PCB</category>
-      
-      <category domain="https://www.starin.top/tags/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/">学习路线</category>
       
       
       <comments>https://www.starin.top/post/712aa5355cb6/#disqus_thread</comments>

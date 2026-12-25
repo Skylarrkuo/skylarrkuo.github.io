@@ -6,7 +6,7 @@
   <link href="https://www.starin.top/atom.xml" rel="self"/>
   
   <link href="https://www.starin.top/"/>
-  <updated>2026-11-30T03:29:54.363Z</updated>
+  <updated>2026-12-25T01:35:49.001Z</updated>
   <id>https://www.starin.top/</id>
   
   <author>
@@ -15,6 +15,37 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>为什么你总觉得自己比别人倒霉？一个藏在时间里的概率陷阱</title>
+    <link href="https://www.starin.top/post/12602bacf0d2/"/>
+    <id>https://www.starin.top/post/12602bacf0d2/</id>
+    <published>2026-12-24T17:24:36.503Z</published>
+    <updated>2026-12-25T01:35:49.001Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;今日主题：&lt;/strong&gt; 检查悖论（Inspection Paradox）与长度偏倚（Length Bias）&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;涉及领域：&lt;/strong&gt;</summary>
+        
+      
+    
+    
+    
+    
+    <category term="概率论" scheme="https://www.starin.top/tags/%E6%A6%82%E7%8E%87%E8%AE%BA/"/>
+    
+    <category term="统计学" scheme="https://www.starin.top/tags/%E7%BB%9F%E8%AE%A1%E5%AD%A6/"/>
+    
+    <category term="检查悖论" scheme="https://www.starin.top/tags/%E6%A3%80%E6%9F%A5%E6%82%96%E8%AE%BA/"/>
+    
+    <category term="长度偏倚" scheme="https://www.starin.top/tags/%E9%95%BF%E5%BA%A6%E5%81%8F%E5%80%9A/"/>
+    
+  </entry>
   
   <entry>
     <title>Fastbootd 不是 Fastboot 2.0：一次把刷机模式讲清楚</title>
@@ -292,11 +323,11 @@
     
     <category term="Hexo" scheme="https://www.starin.top/tags/Hexo/"/>
     
+    <category term="Claude Code" scheme="https://www.starin.top/tags/Claude-Code/"/>
+    
     <category term="Vue.js" scheme="https://www.starin.top/tags/Vue-js/"/>
     
     <category term="Node.js" scheme="https://www.starin.top/tags/Node-js/"/>
-    
-    <category term="Claude Code" scheme="https://www.starin.top/tags/Claude-Code/"/>
     
     <category term="AI辅助开发" scheme="https://www.starin.top/tags/AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91/"/>
     
@@ -444,6 +475,8 @@
     <category term="硬件开发" scheme="https://www.starin.top/categories/%E7%A1%AC%E4%BB%B6%E5%BC%80%E5%8F%91/"/>
     
     
+    <category term="学习路线" scheme="https://www.starin.top/tags/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/"/>
+    
     <category term="硬件开发" scheme="https://www.starin.top/tags/%E7%A1%AC%E4%BB%B6%E5%BC%80%E5%8F%91/"/>
     
     <category term="电子电路" scheme="https://www.starin.top/tags/%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF/"/>
@@ -451,8 +484,6 @@
     <category term="单片机" scheme="https://www.starin.top/tags/%E5%8D%95%E7%89%87%E6%9C%BA/"/>
     
     <category term="PCB" scheme="https://www.starin.top/tags/PCB/"/>
-    
-    <category term="学习路线" scheme="https://www.starin.top/tags/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/"/>
     
   </entry>
   
